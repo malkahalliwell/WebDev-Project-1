@@ -4,95 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="Ben.css">
 </head>
 <body>
     
-<style>
-    body {
-        background-color: #f6eef9;
-        font-family: Arial, sans-serif;
-        margin: 20px;
-    }
-
-    h1 {
-        color: #8e42eb;
-    }
-
-    h2 {
-        color: #4682b4;
-    }
-
-    h3 {
-        color: #6a5acd;
-    }
-
-    p {
-        font-size: 16px;
-        line-height: 1.5;
-    }
-
-    ul {
-        list-style-type: square;
-        padding-left: 20px;
-    }
-
-    table {
-        width: 100%;
-        border-collapse: collapse;
-        margin-top: 20px;
-
-    }
-
-    th, td {
-        border: 1px solid #000000;
-        padding: 8px;
-        text-align: left;
-    }
-
-    th {
-        background-color: #f6eef9;
-    }
-
-footer {
-        text-align: center;
-        margin-top: 20px;
-        padding: 10px;
-        background-color: #f6eef9;
-    }
-
-
-    .flex-container {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 20px;
-    }
-
-    .flex-item {
-        flex: 1 1 calc(33.333% - 20px);
-        box-sizing: border-box;
-    }
-
-/*
-h2 {
-    text-align: center;
-}
-
-
-h2 {
-    display: table;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-
-
-table {
-    max-width: 600px;
-    margin: 0 auto;
-}
-    */
-
-</style>
 
 
 
@@ -140,15 +55,15 @@ table {
 <img src="Images/IMG_1978_Original.JPG" alt="Grand Prismatic Spring" width="600" height="800">
 
 <h2> My Favorite Animals In Yellowstone! </h2>
+<p>Use this checklist to check off the animals you've spotted!</p>
 
-<ul>
-<li> Bison </li>
-<li> Elk </li>
-<li>  Bears </li>
-<li> Wolves </li>
-<li> Moose</li>
-</ul>
+<input type="checkbox" class="animal" value="Bison" onchange="saveChecklist()"> Bison <br>
+<input type="checkbox" class="animal" value="Elk" onchange="saveChecklist()"> Elk <br>
+<input type="checkbox" class="animal" value="Bears" onchange="saveChecklist()"> Bears <br>
+<input type="checkbox" class="animal" value="Wolves" onchange="saveChecklist()"> Wolves <br>
+<input type="checkbox" class="animal" value="Moose" onchange="saveChecklist()"> Moose <br>
 
+<p id="spottedCount"></p>
 
 <img src="Images/IMG_2053_Original.JPG" alt="Bison" width="600" height="800">
 
@@ -180,10 +95,38 @@ table {
     </tr>
 </table>
 
+<h2>If you have been to Yellowstone already, what did you like most?</h2>
+<form id="visitForm">
+    <label for="visitorName">Your name:</label>
+    <input type="text" id="visitorName">
+    <br><br>
+    <label for="favSight">Favorite sight:</label>
+    <select id="favSight">
+        <option value="">Pick one</option>
+        <option>Old Faithful</option>
+        <option>Grand Prismatic Spring</option>
+        <option>Grand Canyon of the Yellowstone</option>
+    </select>
+    <br><br>
+    <label for="favActivity">Favorite activity:</label>
+    <select id="favActivity">
+        <option value="">Pick one</option>
+        <option>Hiking</option>
+        <option>Camping</option>
+        <option>Wildlife Viewing</option>
+        <option>Geyser Viewing</option>
+        <option>Fishing</option>
+    </select>
+    <br><br>
+    <input type="submit" value="Submit">
+</form>
+<p id="formMessage"></p>
+
 <h1> Thank You for Visiting my Page!</h1>
 <img src="Images/IMG_2058_Original.JPG" alt="Yellowstone National Park" width="600" height="800">
-
 
 <footer>
     <p> Ben Calupca's Yellowstone Page </p>
 </footer>
+
+<script src="ben.js"></script>

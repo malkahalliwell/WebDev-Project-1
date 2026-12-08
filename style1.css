@@ -235,4 +235,29 @@ footer a {
     .photo-row.two img {
         height: 180px;
     }
+
+    .add-plan {
+    background-color: rgb(20, 33, 61);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    }
+
+    .add-plan:hover {
+    background-color: rgb(240, 192, 64);
+    color: rgb(20, 33, 61);
+    }
+
+    .add-plan:disabled {
+    background-color: rgb(200, 200, 200);
+    color: rgb(20, 33, 61);
+    cursor: default;
+    }
+
+    .plan-status {
+    text-align: right;
+    font-weight: bold;
+    }
 }

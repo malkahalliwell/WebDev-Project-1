@@ -1,10 +1,12 @@
 header{
-    font-size: 15px;
+    font-size: 20px;
+    font-weight: bold;
     text-align: center;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 body{
     background-color: beige;
+    padding: 20px;
 }
 h1{
     font-size: 60px;
@@ -12,6 +14,8 @@ h1{
     background-color:rgb(221, 221, 188);
     text-align: center;
     color:rgb(118, 95, 65);
+    padding: 15px;
+    border: 12px;
 }
 h2{
     font-size:30px;
@@ -19,10 +23,12 @@ h2{
     color:rgb(118, 95, 65);
     background-color:rgb(221, 221, 188);
     text-align: left;
+    padding: 10px;
 }
 .flexbox-container{
     display:flex;
     flex-direction:column;
+    width: 90%;
 }
 #box1{
     flex:25;
@@ -38,6 +44,10 @@ h2{
     flex:25;
 }
 .box-common{
+    background-color: rgb(245,245,225);
+    padding: 15px;
+    border: 12px;
+    margin: 20px;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     text-align:justify;
 }
@@ -59,6 +69,11 @@ thead{
     color:rgb(118, 95, 65);
 }
 td{
+    padding: 10px;
     border: 2px solid;
     border-color: rgb(118, 95, 65);
+}
+a{
+    color:rgb(80, 60, 35);
+    font-weight: bold;
 }
